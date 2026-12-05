@@ -1,0 +1,42 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Rust / Cargo
+/watch-app/target/
+*.wp2app
+*.wp2icon
+
+# BLE session caches, pairing secrets, firmware dumps & vendor binaries
+sessions.json
+*pairing*
+*channel_key*
+*.bin
+*.elf
+*.aota
+*.ppm
+runs/
+
+# Node / Web UI
+node_modules/
+web-ui/dist/
+*.tsbuildinfo
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

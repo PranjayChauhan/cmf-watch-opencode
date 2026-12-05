@@ -1,0 +1,25 @@
+[package]
+name = "opencode"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+cmf-wp2-app = { path = "../../cmf-watch-sdk/sdk/cmf-wp2-app" }
+cmf-wp2-ui = { path = "../../cmf-watch-sdk/sdk/cmf-wp2-ui" }
+
+[dev-dependencies]
+wp2-core = { path = "../../cmf-watch-sdk/fw/wp2-core" }
+
+[[bin]]
+name = "opencode"
+bench = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true
+codegen-units = 1
